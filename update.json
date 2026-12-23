@@ -1,0 +1,31 @@
+{
+ "sources": [
+  "https://github.com/dlar092/LarinMod/releases/latest/download/update.json",
+  "https://raw.githubusercontent.com/dlar092/LarinMod/main/update.json"
+ ],
+ "live": {
+  "version": "1.1.0",
+  "base": "1.1.0",
+  "notes": [
+   "Мод сам предлагает обновиться, когда выходит новая версия"
+  ],
+  "page": "https://github.com/dlar092/LarinMod/releases/latest",
+  "urls": [],
+  "size": 0,
+  "sha256": "",
+  "remove": []
+ },
+ "beta": {
+  "version": "1.1.0",
+  "base": "1.1.0",
+  "notes": [
+   "Мод сам предлагает обновиться, когда выходит новая версия",
+   "Перевод всех новых текстов беты и исправления устаревших описаний черт"
+  ],
+  "page": "https://github.com/dlar092/LarinMod/releases/latest",
+  "urls": [],
+  "size": 0,
+  "sha256": "",
+  "remove": []
+ }
+}
