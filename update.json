@@ -4,31 +4,35 @@
   "https://raw.githubusercontent.com/dlar092/LarinMod/main/update.json"
  ],
  "live": {
-  "version": "1.1.3",
+  "version": "1.1.2",
   "base": "1.1.0",
   "notes": [
-   "Новые настройки громкости по умолчанию: русская озвучка 35%, голоса врагов 36%, фоновый гомон 3%, английский оригинал выключен. Если мод уже стоит, твои настройки не изменятся"
+   "Дарак говорит новым голосом: низкий, орочий, с рыком. Переозвучены все его реплики",
+   "Элсворт, отец Одессы, теперь звучит как старик. Переозвучены все его реплики",
+   "Кузнец Филлмор больше не здоровается по-украински"
   ],
   "page": "https://github.com/dlar092/LarinMod/releases/latest",
   "urls": [
-   "https://github.com/dlar092/LarinMod/releases/download/v1.1.3/LarinMod_update_live_1.1.3.zip"
+   "https://github.com/dlar092/LarinMod/releases/download/v1.1.2/LarinMod_update_live_1.1.2.zip"
   ],
-  "size": 20143799,
-  "sha256": "3bf9f3e38f0eddcf8f6ad5b097334cd3b7bbc5530ac1dc64107197b65c01094d",
+  "size": 20112739,
+  "sha256": "a87b3f57fe726998a0cd714fdb1bcf6a7ee9a80d080561050fa2c40d6e76850d",
   "remove": []
  },
  "beta": {
-  "version": "1.1.3",
+  "version": "1.1.2",
   "base": "1.1.0",
   "notes": [
-   "Новые настройки громкости по умолчанию: русская озвучка 35%, голоса врагов 36%, фоновый гомон 3%, прохожие и стража 7%, английский оригинал выключен. Если мод уже стоит, твои настройки не изменятся"
+   "Дарак говорит новым голосом: низкий, орочий, с рыком. Переозвучены все его реплики",
+   "Элсворт, отец Одессы, теперь звучит как старик. Переозвучены все его реплики",
+   "Кузнец Филлмор больше не здоровается по-украински, субтитр тоже исправлен"
   ],
   "page": "https://github.com/dlar092/LarinMod/releases/latest",
   "urls": [
-   "https://github.com/dlar092/LarinMod/releases/download/v1.1.3/LarinMod_update_beta_1.1.3.zip"
+   "https://github.com/dlar092/LarinMod/releases/download/v1.1.2/LarinMod_update_beta_1.1.2.zip"
   ],
-  "size": 20387312,
-  "sha256": "81b53564712f572e03ef1a5e2f3856642c7b805f3cb5673ab9b06a297f2bd37c",
+  "size": 20387310,
+  "sha256": "cb09cffd506be393406112b42b41373bb7a1762e9386082402ea4354047cdc38",
   "remove": []
  }
 }
