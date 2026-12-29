@@ -11,7 +11,7 @@ LarinMod — фанатская русская озвучка No Rest for the Wi
 | Твоя версия игры | Что качать |
 |---|---|
 | **Обычная** (build 29466) | ⬇ **[LarinModSetup.exe](https://github.com/dlar092/LarinMod/releases/latest/download/LarinModSetup.exe)** (433 МБ) |
-| **Открытая бета** (build 36880) | ⬇ **[LarinModSetup_for_Beta.exe](https://github.com/dlar092/LarinMod/releases/latest/download/LarinModSetup_for_Beta.exe)** (514 МБ) |
+| **Открытая бета** (build 36880) | ⬇ **[LarinModSetup_for_Beta.exe](https://github.com/dlar092/LarinMod/releases/latest/download/LarinModSetup_for_Beta.exe)** (545 МБ) |
 
 **Не знаешь, какая у тебя?** В Steam нажми на игру правой кнопкой → «Свойства» → «Бета-версии». Если там ничего не выбрано, игра обычная. Если выбрана ветка `experimental`, это бета. Ошибиться не страшно: установщик сам проверит версию и подскажет, какой файл нужен.
 
